@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Diamond Private Limited</title>
+
+<script>
+function login(){
+
+var emp=document.getElementById("empid").value;
+var pass=document.getElementById("pass").value;
+
+if(pass=="Diamond@1998"){
+
+window.location.href="https://forms.gle/AGthm8oyiaYYp1kTA?entry.123456789="+emp;
+
+}else{
+
+alert("Wrong Password");
+
+}
+
+}
+</script>
+
+</head>
+
+<body>
+
+<h2>Diamond Private Limited Employee Login</h2>
+
+Employee ID<br>
+<input type="text" id="empid"><br><br>
+
+Password<br>
+<input type="password" id="pass"><br><br>
+
+<button onclick="login()">Login</button>
+
+</body>
+</html>
